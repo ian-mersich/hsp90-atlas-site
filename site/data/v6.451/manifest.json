@@ -457,15 +457,15 @@
       "path": "CHANGELOG.md",
       "media_type": "text/markdown; charset=utf-8",
       "rows": null,
-      "bytes": 2482,
-      "sha256": "30bc563c27e1c9d664c8bb89fdb7fac7b4da2ad88a93699d24763c951e00347a"
+      "bytes": 3040,
+      "sha256": "0f5d4b6b5ae4209b74f238a56278403d39d4490b33c05e8844e5f3d7b83abc81"
     },
     {
       "path": "DATA_HORIZONS.md",
       "media_type": "text/markdown; charset=utf-8",
       "rows": null,
-      "bytes": 2751,
-      "sha256": "258d64cfdf4ff62ed14ccf2e78631aedb70a3fe3dc92c612711a95eea01c1aae"
+      "bytes": 3624,
+      "sha256": "a46bccd70a0ef89ec7a56c6d0ff189dbce784d4922b4d80934558a516bec877d"
     },
     {
       "path": "RELEASE_CONTRACT.json",
@@ -627,5 +627,7 @@
       "pair_universe_release": "v6.104",
       "path": "analytics/manifest.json"
     }
-  }
+  },
+  "documentation_revision": 1,
+  "core_download": "hsp90-atlas-v6.451-core-release-docs.1.zip"
 }
