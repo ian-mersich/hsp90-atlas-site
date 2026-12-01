@@ -1,0 +1,66 @@
+{
+  "site_version": "v1.6.452",
+  "dataset_version": "v6.452",
+  "base_path": "/hsp90-atlas-site/",
+  "inherited_dataset_version": "v6.451",
+  "core_review_checkpoint": "P172",
+  "cochaperone_review_horizon": "v6.301",
+  "cycle_model_version": "v6.303",
+  "cycle_review_horizon": "v6.443",
+  "counts": {
+    "coreFindings": 4150,
+    "coreVerified": 4141,
+    "corePending": 7,
+    "coreSkipped": 2,
+    "cochaperoneFindings": 457,
+    "cochaperoneLinkEligibleFindings": 444,
+    "cochaperoneSourceReviewedPairs": 351
+  },
+  "artifacts": [
+    {
+      "path": "evidence/atlas-findings.tsv",
+      "bytes": 2787162,
+      "sha256": "62b3ff87276283e0ea51846a6667d74e5f5905876aca0e9b526540dc4ad5613c"
+    },
+    {
+      "path": "evidence/cochaperone-findings.json",
+      "bytes": 459870,
+      "sha256": "251fdebd95f26ae6af1c30c4f4ec64dfd5260109d193cb6152d1ad959fd9da4e"
+    },
+    {
+      "path": "evidence/cochaperone-findings.tsv",
+      "bytes": 249394,
+      "sha256": "5df6b38908ad0cc5f8ed869735f9a59e9c702e807901548a55fe813a9bef9578"
+    },
+    {
+      "path": "evidence/core-review.json",
+      "bytes": 538994,
+      "sha256": "5a3499720153b50cfbcde9c79812a76137537a665fd2febd30d7d876bdc064ce"
+    },
+    {
+      "path": "evidence/core-review.tsv",
+      "bytes": 2470630,
+      "sha256": "6d6c22b7bb5292f6decd47c57337d533b7c269ce45dae5fa471e0f21d44fbb1d"
+    },
+    {
+      "path": "evidence/hsp90-atlas-v6.452-evidence.zip",
+      "bytes": 700584,
+      "sha256": "22bcc76129781957ac624fecb0930bbac7ef893711f87a0136ea631700949c18"
+    },
+    {
+      "path": "evidence/manifest.json",
+      "bytes": 1192,
+      "sha256": "23819dbeab676f1e2d1e53911763a5be7c379b2c76167f9535ab36f1986f5e02"
+    },
+    {
+      "path": "structures/structure-1elr.json",
+      "bytes": 4659,
+      "sha256": "6b3577cc15210c1e86cfda802b8f58e34e93aba95bc0289796e4a35bd6e5624a"
+    },
+    {
+      "path": "structures/structure-5fwk.json",
+      "bytes": 109670,
+      "sha256": "06addae8c55ebc9965d4e223e1f87902f8061e02f013faf219e32cfa761a3f6b"
+    }
+  ]
+}
